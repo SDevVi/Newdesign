@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indian Classical Dance Academy</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      background-color: #0f0f0f;
+      color: #f2f2f2;
+    }
+
+    .navbar {
+      background-color: #1a1a1a;
+    }
+
+    .section-box {
+      background-color: #1c1c1c;
+    }
+
+    .card {
+      background-color: #222;
+      color: #fff;
+      border: 1px solid #333;
+    }
+
+    .card img {
+      height: 220px;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .heading-gold {
+      color: #d4af37;
+    }
+
+    .btn-gold {
+      background-color: #d4af37;
+      color: #000;
+      border: none;
+    }
+
+    .btn-gold:hover {
+      background-color: #c49b2f;
+      color: #000;
+    }
+
+    .carousel-item img {
+      height: 85vh;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .carousel-caption {
+      background: rgba(0,0,0,0.55);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    table {
+      background-color: #1c1c1c;
+      color: #fff;
+    }
+
+    th {
+      color: #d4af37;
+    }
+
+    footer {
+      background-color: #1a1a1a;
+      color: #d4af37;
+      padding: 15px 0;
+      text-align: center;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-4">
+  <div class="container-fluid">
+    <a class="navbar-brand fs-2 fw-bold text-warning" href="#">The Nritya Academy</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item mx-2"><a class="nav-link fs-5" href="#home">Home</a></li>
+        <li class="nav-item mx-2"><a class="nav-link fs-5" href="#styles">Dance Forms</a></li>
+        <li class="nav-item mx-2"><a class="nav-link fs-5" href="#classes">Classes</a></li>
+        <li class="nav-item mx-2"><a class="nav-link fs-5" href="#subscribe">Subscribe</a></li>
+        <li class="nav-item mx-2"><a class="nav-link fs-5" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SLIDER (Original Style Restored) -->
+<div id="danceCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="./images/grroup.jpg" class="d-block w-100">
+      <div class="carousel-caption">
+        <h2 class="heading-gold">Indian Classical Dance</h2>
+        <p>Rich cultural heritage combining rhythm, expression, and storytelling.</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="./images/mudra1.jpg" class="d-block w-100">
+      <div class="carousel-caption">
+        <h2 class="heading-gold">Art of Expression</h2>
+        <p>Facial expressions, hand gestures, and graceful movements tell stories and convey emotions.</p>
+      </div>
+    </div>
+
+
+    <div class="carousel-item">
+      <img src="./images/chilankaa.jpeg" class="d-block w-100">
+      <div class="carousel-caption">
+        <h2 class="heading-gold">Tradition & Discipline</h2>
+        <p>Learning classical dance develops focus, confidence, and cultural awareness.</p>
+      </div>
+    </div>
+
+
+  </div>
+
+  <button class="carousel-control-prev" data-bs-target="#danceCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" data-bs-target="#danceCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- DANCE FORMS -->
+<div class="container border border-2 mt-5 p-4 shadow section-box" id="styles">
+  <h3 class="text-center heading-gold mb-4">Indian Classical Dance Forms</h3>
+  <div class="row">
+
+    <div class="col-md-3 mb-3">
+      <div class="card">
+        <img src="./images/bharata.jpg" class="card-img" style="height: 380px; object-fit: cover;" >
+        <div class="card-body text-center">
+          <h5>Bharatanatyam</h5>
+          <p>Strength & devotion</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card">
+        <img src="./images/kathakk1.jpg" class="card-img" style="height: 280px; object-fit: cover;">
+        <div class="card-body text-center">
+          <h5>Kathak</h5>
+          <p>Rhythm & Footwork</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card">
+        <img src="./images/mohiniyattam1.jpg" class="card-img" style="height: 280px; object-fit: cover;">
+        <div class="card-body text-center">
+          <h5>Mohiniyattom</h5>
+          <p>Expression & Elegance </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card">
+        <img src="./images/kuchipudi.jpg" class="card-img" style="height: 380px; object-fit: cover;">
+        <div class="card-body text-center">
+          <h5>Kuchipudi</h5>
+          <p>Energy & Grace</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- CLASS SCHEDULE -->
+<div class="container border border-2 mt-5 p-4 shadow section-box" id="classes">
+  <h3 class="text-center heading-gold mb-4">Class Schedule</h3>
+
+  <table class="table table-dark table-bordered text-center">
+    <tr>
+      <th>Dance Form</th>
+      <th>Days</th>
+      <th>Time</th>
+    </tr>
+    <tr>
+      <td>Bharatanatyam</td>
+      <td>Mon - Fri</td>
+      <td>6:00 PM – 7:30 PM</td>
+    </tr>
+    <tr>
+      <td>Kathak</td>
+      <td>Tue - Sat</td>
+      <td>5:00 PM – 6:30 PM</td>
+    </tr>
+    <tr>
+      <td>Mohiniyattom</td>
+      <td>Weekend</td>
+      <td>9:00 AM – 11:00 AM</td>
+    </tr>
+    <tr>
+      <td>Kuchipudi</td>
+      <td>Weekend</td>
+      <td>4:00 PM – 6:00 PM</td>
+    </tr>
+  </table>
+</div>
+
+<!-- SUBSCRIPTION -->
+<div class="container border border-2 mt-5 p-4 shadow section-box text-center" id="subscribe">
+  <h3 class="heading-gold mb-3">Join Our Dance Community</h3>
+  <p>Learn • Perform • Celebrate Tradition</p>
+
+  <div class="row justify-content-center">
+    <div class="col-md-4 mb-3">
+      <div class="card p-4">
+        <h4>Monthly</h4>
+        <h3>₹1500</h3>
+        <button class="btn btn-gold mt-2">Subscribe</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+      <div class="card p-4 border border-warning">
+        <h4>Yearly</h4>
+        <h3>₹15000</h3>
+        <button class="btn btn-gold mt-2">Subscribe</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="container border border-2 mt-5 p-4 shadow section-box" id="contact">
+  <h3 class="text-center heading-gold mb-4">Contact Us</h3>
+
+  <form>
+    <input type="text" class="form-control mb-3" placeholder="Full Name">
+    <input type="email" class="form-control mb-3" placeholder="Email">
+    <textarea class="form-control mb-3" placeholder="Message"></textarea>
+    <input type="submit" class="btn btn-gold w-100">
+  </form>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  &copy; 2026 The Nritya Academy. All rights reserved.
+</footer>
+
+</body>
+</html>
